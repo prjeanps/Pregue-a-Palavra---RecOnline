@@ -1,0 +1,8 @@
+{
+  "name": "RecOnLine",
+  "description": "App nativo da Rádio RecOnLine: player ao vivo, transmissão contínua, programação, pedidos de música e modo tela cheia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

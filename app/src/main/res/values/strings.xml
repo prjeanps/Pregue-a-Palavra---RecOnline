@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">RecOnLine</string>
+    <string name="radio_status_live">AO VIVO</string>
+    <string name="radio_status_offline">OFFLINE</string>
+    <string name="radio_status_connecting">CONECTANDO...</string>
+    <string name="tab_mp3_player">Meus MP3</string>
+    <string name="mp3_search_hint">Buscar louvores no celular...</string>
+    <string name="mp3_scan_device">Escanear Celular</string>
+    <string name="mp3_import_file">Importar MP3</string>
+    <string name="mp3_create_playlist">Criar Playlist</string>
+    <string name="download_apk">Baixar APK</string>
+    <string name="tab_reconline_ia">RecOnLine IA</string>
+    <string name="ai_assistant_title">RecOnLine IA</string>
+    <string name="ai_assistant_subtitle">Música Gospel, Vozes, Banda, Coral &amp; Teologia</string>
+    <string name="ai_input_placeholder">Pergunte sobre vozes, hinos, banda, Bíblia...</string>
+</resources>
